@@ -1,6 +1,7 @@
 {
   "posted": [
-    "https://soulsoilstation.co.jp/tool-disinfection/"
+    "https://soulsoilstation.co.jp/tool-disinfection/",
+    "https://soulsoilstation.co.jp/crested-growth/"
   ],
   "history": [
     {
@@ -884,6 +885,13 @@
       "url": "https://soulsoilstation.co.jp/tool-disinfection/",
       "title": "剪定ばさみの消毒は何が正解？｜アルコール・塩素・火炎を科学比較",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/e5623d607a08185241378278a1685d226ffb178a/images/tool-disinfection.jpg"
+    },
+    {
+      "timestamp": "2026-11-29T03:36:15.344157",
+      "media_id": "18467827792138371",
+      "url": "https://soulsoilstation.co.jp/crested-growth/",
+      "title": "綴化・石化・モンストとは？成長点の異変が生む珍奇な姿を科学解説",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/14ae1b17019b20f5062e1eee396b338c3cab35d6/images/crested-growth.jpg"
     }
   ]
 }
