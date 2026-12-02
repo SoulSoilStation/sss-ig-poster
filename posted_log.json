@@ -3,7 +3,8 @@
     "https://soulsoilstation.co.jp/tool-disinfection/",
     "https://soulsoilstation.co.jp/crested-growth/",
     "https://soulsoilstation.co.jp/caudex-lifespan/",
-    "https://soulsoilstation.co.jp/caudex-shape/"
+    "https://soulsoilstation.co.jp/caudex-shape/",
+    "https://soulsoilstation.co.jp/caudex-definition/"
   ],
   "history": [
     {
@@ -908,6 +909,13 @@
       "url": "https://soulsoilstation.co.jp/caudex-shape/",
       "title": "塊根植物の形はいつ決まる？丸型・縦長・扁平を左右する遺伝と環境の科学",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/af83ca0298bf60ccee54f5ea1e3f97fe57fd17e3/images/caudex-shape.jpg"
+    },
+    {
+      "timestamp": "2026-12-02T18:04:43.485236",
+      "media_id": "17959363227320587",
+      "url": "https://soulsoilstation.co.jp/caudex-definition/",
+      "title": "「塊根植物」は分類ではない｜コーデックス・多肉・球根の違いを科学解説",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/d83efdeb6c0c0e5f6a6b05c0e2db77ae7f0bd1be/images/caudex-definition.jpg"
     }
   ]
 }
