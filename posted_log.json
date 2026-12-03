@@ -4,7 +4,8 @@
     "https://soulsoilstation.co.jp/crested-growth/",
     "https://soulsoilstation.co.jp/caudex-lifespan/",
     "https://soulsoilstation.co.jp/caudex-shape/",
-    "https://soulsoilstation.co.jp/caudex-definition/"
+    "https://soulsoilstation.co.jp/caudex-definition/",
+    "https://soulsoilstation.co.jp/tylecodon-winter/"
   ],
   "history": [
     {
@@ -916,6 +917,13 @@
       "url": "https://soulsoilstation.co.jp/caudex-definition/",
       "title": "「塊根植物」は分類ではない｜コーデックス・多肉・球根の違いを科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/d83efdeb6c0c0e5f6a6b05c0e2db77ae7f0bd1be/images/caudex-definition.jpg"
+    },
+    {
+      "timestamp": "2026-12-03T22:01:57.075769",
+      "media_id": "18085954715711450",
+      "url": "https://soulsoilstation.co.jp/tylecodon-winter/",
+      "title": "チレコドンの冬管理｜落葉・しわ・成長停止の原因と対策を科学解説",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/485b92ea4a25352d8dd8975753000b565178a772/images/tylecodon-winter.jpg"
     }
   ]
 }
