@@ -8,7 +8,8 @@
     "https://soulsoilstation.co.jp/tylecodon-winter/",
     "https://soulsoilstation.co.jp/cold-acclimation/",
     "https://soulsoilstation.co.jp/indoor-timing/",
-    "https://soulsoilstation.co.jp/seedling-winter/"
+    "https://soulsoilstation.co.jp/seedling-winter/",
+    "https://soulsoilstation.co.jp/shrub-caudex/"
   ],
   "history": [
     {
@@ -948,6 +949,13 @@
       "url": "https://soulsoilstation.co.jp/seedling-winter/",
       "title": "実生苗の冬越しは成株と同じでいい？夏型塊根の低温と乾燥を科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/23396575e3517f735ccaf6cab3cd1c544cff0dc2/images/seedling-winter.jpg"
+    },
+    {
+      "timestamp": "2026-12-07T04:07:23.335765",
+      "media_id": "17992061942881002",
+      "url": "https://soulsoilstation.co.jp/shrub-caudex/",
+      "title": "潅木とは？潅木の水やりのコツ｜パキポとの違いを科学解説",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/7d0630bdfba4f1eda078a0d08ecf2da7e609b6e2/images/shrub-caudex.jpg"
     }
   ]
 }
