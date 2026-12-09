@@ -10,7 +10,8 @@
     "https://soulsoilstation.co.jp/indoor-timing/",
     "https://soulsoilstation.co.jp/seedling-winter/",
     "https://soulsoilstation.co.jp/shrub-caudex/",
-    "https://soulsoilstation.co.jp/indoor-acclimation/"
+    "https://soulsoilstation.co.jp/indoor-acclimation/",
+    "https://soulsoilstation.co.jp/pet-safety/"
   ],
   "history": [
     {
@@ -964,6 +965,13 @@
       "url": "https://soulsoilstation.co.jp/indoor-acclimation/",
       "title": "室内に移すと葉が落ちるのはなぜ？塊根植物の順化ストレスを科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/c45ea8515dfc8b9b48d4a7160ca3af7177583246/images/indoor-acclimation.jpg"
+    },
+    {
+      "timestamp": "2026-12-09T07:33:38.830922",
+      "media_id": "17980433334187651",
+      "url": "https://soulsoilstation.co.jp/pet-safety/",
+      "title": "犬猫に危険な塊根植物・多肉植物｜樹液・トゲ・誤食の対策",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/ad61e5acd02c2a4461dcad00062e32f3d8a97651/images/pet-safety.jpg"
     }
   ]
 }
