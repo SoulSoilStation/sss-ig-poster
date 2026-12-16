@@ -3,7 +3,8 @@
     "https://soulsoilstation.co.jp/cold-acclimation/",
     "https://soulsoilstation.co.jp/crested-growth/",
     "https://soulsoilstation.co.jp/outdoor-overwintering/",
-    "https://soulsoilstation.co.jp/seedling-winter/"
+    "https://soulsoilstation.co.jp/seedling-winter/",
+    "https://soulsoilstation.co.jp/tylecodon-winter/"
   ],
   "history": [
     {
@@ -999,6 +1000,13 @@
       "url": "https://soulsoilstation.co.jp/seedling-winter/",
       "title": "実生苗の冬越しは成株と同じでいい？夏型塊根の低温と乾燥を科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/e63c3d2fd56145ef953aa09282d064cecfa5a9f6/images/seedling-winter.jpg"
+    },
+    {
+      "timestamp": "2026-12-16T10:08:12.941336",
+      "media_id": "18439340965196971",
+      "url": "https://soulsoilstation.co.jp/tylecodon-winter/",
+      "title": "チレコドンの冬管理｜落葉・しわ・成長停止の原因と対策を科学解説",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/e65e34a4d8e8e42b576a53f878bee47a15b823fa/images/tylecodon-winter.jpg"
     }
   ]
 }
