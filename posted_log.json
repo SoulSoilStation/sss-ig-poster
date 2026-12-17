@@ -4,7 +4,8 @@
     "https://soulsoilstation.co.jp/crested-growth/",
     "https://soulsoilstation.co.jp/outdoor-overwintering/",
     "https://soulsoilstation.co.jp/seedling-winter/",
-    "https://soulsoilstation.co.jp/tylecodon-winter/"
+    "https://soulsoilstation.co.jp/tylecodon-winter/",
+    "https://soulsoilstation.co.jp/indoor-acclimation/"
   ],
   "history": [
     {
@@ -1007,6 +1008,13 @@
       "url": "https://soulsoilstation.co.jp/tylecodon-winter/",
       "title": "チレコドンの冬管理｜落葉・しわ・成長停止の原因と対策を科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/e65e34a4d8e8e42b576a53f878bee47a15b823fa/images/tylecodon-winter.jpg"
+    },
+    {
+      "timestamp": "2026-12-17T03:07:30.448979",
+      "media_id": "18369133336247800",
+      "url": "https://soulsoilstation.co.jp/indoor-acclimation/",
+      "title": "室内に移すと葉が落ちるのはなぜ？塊根植物の順化ストレスを科学解説",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/f61c7f3c8bd8d1ffb96f3dd4e2ac33d749a8bac8/images/indoor-acclimation.jpg"
     }
   ]
 }
