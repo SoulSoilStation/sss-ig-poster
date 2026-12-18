@@ -5,7 +5,8 @@
     "https://soulsoilstation.co.jp/outdoor-overwintering/",
     "https://soulsoilstation.co.jp/seedling-winter/",
     "https://soulsoilstation.co.jp/tylecodon-winter/",
-    "https://soulsoilstation.co.jp/indoor-acclimation/"
+    "https://soulsoilstation.co.jp/indoor-acclimation/",
+    "https://soulsoilstation.co.jp/radiation-frost/"
   ],
   "history": [
     {
@@ -1015,6 +1016,13 @@
       "url": "https://soulsoilstation.co.jp/indoor-acclimation/",
       "title": "室内に移すと葉が落ちるのはなぜ？塊根植物の順化ストレスを科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/f61c7f3c8bd8d1ffb96f3dd4e2ac33d749a8bac8/images/indoor-acclimation.jpg"
+    },
+    {
+      "timestamp": "2026-12-18T02:00:15.452546",
+      "media_id": "18109139876022482",
+      "url": "https://soulsoilstation.co.jp/radiation-frost/",
+      "title": "冬の放射冷却で塊根植物が凍るのはいつ？ベランダの最低温度を予報から読む方法",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/d4f56642356928c17c38258fbc1c107c27394987/images/radiation-frost.jpg"
     }
   ]
 }
