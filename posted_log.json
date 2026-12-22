@@ -9,7 +9,8 @@
     "https://soulsoilstation.co.jp/radiation-frost/",
     "https://soulsoilstation.co.jp/indoor-timing/",
     "https://soulsoilstation.co.jp/caudex-definition/",
-    "https://soulsoilstation.co.jp/trait-segregation/"
+    "https://soulsoilstation.co.jp/trait-segregation/",
+    "https://soulsoilstation.co.jp/shrub-caudex/"
   ],
   "history": [
     {
@@ -1047,6 +1048,13 @@
       "url": "https://soulsoilstation.co.jp/trait-segregation/",
       "title": "交配した種から親と同じ株は生まれる？遺伝・形質分離・選抜育種を科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/4f64f24e5105b09617d5871bdcd50891e4074aa0/images/trait-segregation.jpg"
+    },
+    {
+      "timestamp": "2026-12-22T03:44:40.039820",
+      "media_id": "18021295355994720",
+      "url": "https://soulsoilstation.co.jp/shrub-caudex/",
+      "title": "潅木とは？潅木の水やりのコツ｜パキポとの違いを科学解説",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/04155791a7fdc446a7465b62bce53e028135f5e4/images/shrub-caudex.jpg"
     }
   ]
 }
