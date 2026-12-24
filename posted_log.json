@@ -1,16 +1,5 @@
 {
   "posted": [
-    "https://soulsoilstation.co.jp/cold-acclimation/",
-    "https://soulsoilstation.co.jp/crested-growth/",
-    "https://soulsoilstation.co.jp/outdoor-overwintering/",
-    "https://soulsoilstation.co.jp/seedling-winter/",
-    "https://soulsoilstation.co.jp/tylecodon-winter/",
-    "https://soulsoilstation.co.jp/indoor-acclimation/",
-    "https://soulsoilstation.co.jp/radiation-frost/",
-    "https://soulsoilstation.co.jp/indoor-timing/",
-    "https://soulsoilstation.co.jp/caudex-definition/",
-    "https://soulsoilstation.co.jp/trait-segregation/",
-    "https://soulsoilstation.co.jp/shrub-caudex/",
     "https://soulsoilstation.co.jp/light-uniformity/"
   ],
   "history": [
@@ -1063,6 +1052,13 @@
       "url": "https://soulsoilstation.co.jp/light-uniformity/",
       "title": "植物育成ライトのムラで株が歪む原因と対策｜照射角・距離・配置を科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/ebf6842847314a2188261646831e99812ae0e2ea/images/light-uniformity.jpg"
+    },
+    {
+      "timestamp": "2026-12-24T03:04:48.196819",
+      "media_id": "18037157594884309",
+      "url": "https://soulsoilstation.co.jp/light-uniformity/",
+      "title": "植物育成ライトのムラで株が歪む原因と対策｜照射角・距離・配置を科学解説",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/c8c7050d6ce10d49a2b9696c9943e576de2bf244/images/light-uniformity.jpg"
     }
   ]
 }
