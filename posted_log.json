@@ -1,7 +1,8 @@
 {
   "posted": [
     "https://soulsoilstation.co.jp/light-uniformity/",
-    "https://soulsoilstation.co.jp/caudex-definition/"
+    "https://soulsoilstation.co.jp/caudex-definition/",
+    "https://soulsoilstation.co.jp/trait-segregation/"
   ],
   "history": [
     {
@@ -1067,6 +1068,13 @@
       "url": "https://soulsoilstation.co.jp/caudex-definition/",
       "title": "「塊根植物」は分類ではない｜コーデックス・多肉・球根の違いを科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/d84d36f51848a3e64f2a3572ceed440c07552a3a/images/caudex-definition.jpg"
+    },
+    {
+      "timestamp": "2026-12-26T02:50:06.114858",
+      "media_id": "18003861900047224",
+      "url": "https://soulsoilstation.co.jp/trait-segregation/",
+      "title": "交配した種から親と同じ株は生まれる？遺伝・形質分離・選抜育種を科学解説",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/8e731fd8b24483237df1cb87b70151717dfbee93/images/trait-segregation.jpg"
     }
   ]
 }
