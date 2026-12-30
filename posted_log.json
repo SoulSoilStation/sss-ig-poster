@@ -5,7 +5,8 @@
     "https://soulsoilstation.co.jp/trait-segregation/",
     "https://soulsoilstation.co.jp/outdoor-overwintering/",
     "https://soulsoilstation.co.jp/shrub-caudex/",
-    "https://soulsoilstation.co.jp/winter-blackout/"
+    "https://soulsoilstation.co.jp/winter-blackout/",
+    "https://soulsoilstation.co.jp/tylecodon-winter/"
   ],
   "history": [
     {
@@ -1099,6 +1100,13 @@
       "url": "https://soulsoilstation.co.jp/winter-blackout/",
       "title": "冬の停電から塊根植物を守る方法｜電気なしの保温術と優先順位を科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/1035d388f48241a0e421ebe292a105f8fbcd7265/images/winter-blackout.jpg"
+    },
+    {
+      "timestamp": "2026-12-30T03:21:23.412943",
+      "media_id": "18115161472904191",
+      "url": "https://soulsoilstation.co.jp/tylecodon-winter/",
+      "title": "チレコドンの冬管理｜落葉・しわ・成長停止の原因と対策を科学解説",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/fd8663273260d96e2c4fa2b11d0aafbbc6236436/images/tylecodon-winter.jpg"
     }
   ]
 }
