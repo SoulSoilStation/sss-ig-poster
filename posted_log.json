@@ -6,7 +6,8 @@
     "https://soulsoilstation.co.jp/outdoor-overwintering/",
     "https://soulsoilstation.co.jp/shrub-caudex/",
     "https://soulsoilstation.co.jp/winter-blackout/",
-    "https://soulsoilstation.co.jp/tylecodon-winter/"
+    "https://soulsoilstation.co.jp/tylecodon-winter/",
+    "https://soulsoilstation.co.jp/dark-period/"
   ],
   "history": [
     {
@@ -1107,6 +1108,13 @@
       "url": "https://soulsoilstation.co.jp/tylecodon-winter/",
       "title": "チレコドンの冬管理｜落葉・しわ・成長停止の原因と対策を科学解説",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/fd8663273260d96e2c4fa2b11d0aafbbc6236436/images/tylecodon-winter.jpg"
+    },
+    {
+      "timestamp": "2026-12-31T03:30:57.405045",
+      "media_id": "18121354103601378",
+      "url": "https://soulsoilstation.co.jp/dark-period/",
+      "title": "夜の常夜灯は植物に害？暗期の意味とLED点灯スケジュールを科学解説【塊根・多肉】",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/7d0d28cbd6d8192f9b233e9c2334a5eb55efe233/images/dark-period.jpg"
     }
   ]
 }
