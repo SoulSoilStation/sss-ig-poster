@@ -7,7 +7,8 @@
     "https://soulsoilstation.co.jp/shrub-caudex/",
     "https://soulsoilstation.co.jp/winter-blackout/",
     "https://soulsoilstation.co.jp/tylecodon-winter/",
-    "https://soulsoilstation.co.jp/dark-period/"
+    "https://soulsoilstation.co.jp/dark-period/",
+    "https://soulsoilstation.co.jp/radiation-frost/"
   ],
   "history": [
     {
@@ -1115,6 +1116,13 @@
       "url": "https://soulsoilstation.co.jp/dark-period/",
       "title": "夜の常夜灯は植物に害？暗期の意味とLED点灯スケジュールを科学解説【塊根・多肉】",
       "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/7d0d28cbd6d8192f9b233e9c2334a5eb55efe233/images/dark-period.jpg"
+    },
+    {
+      "timestamp": "2027-01-01T03:38:43.153475",
+      "media_id": "18235809079328462",
+      "url": "https://soulsoilstation.co.jp/radiation-frost/",
+      "title": "冬の放射冷却で塊根植物が凍るのはいつ？ベランダの最低温度を予報から読む方法",
+      "image_url": "https://raw.githubusercontent.com/SoulSoilStation/sss-ig-poster/70f17e6582b9710026dd861e2521e809b128e35f/images/radiation-frost.jpg"
     }
   ]
 }
